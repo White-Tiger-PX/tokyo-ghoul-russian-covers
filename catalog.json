@@ -1,0 +1,577 @@
+[
+  {
+    "id": "tokyo-ghoul-01",
+    "title": "Токийский гуль. Книга 1",
+    "isbn": "9785389151079",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-01/front.avif",
+        "sha256": "8adc3238f577d4056d1648df5c3c547416a719064f8ecf87504d8a19ca6128fe",
+        "bytes": 145428,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-01/spine.png",
+        "sha256": "d9dfc73879ea7ee309a40b2e152ca10c99213720be32aea295f57f90ffaff019",
+        "bytes": 1148155,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-01/back.avif",
+        "sha256": "cafd98ab7f64021d76041c58b40fc48521d6c165169f1798a778dbdb33e7763f",
+        "bytes": 45248,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-02",
+    "title": "Токийский гуль. Книга 2",
+    "isbn": "9785389153837",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-02/front.avif",
+        "sha256": "d78b8e0cbe2093c4d6e672d28bbacff0338ce16051947560ca6526f0f202e01a",
+        "bytes": 124652,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-02/spine.png",
+        "sha256": "30b597467b226d9300fa12e7e6d3618cdbc977a757403fc11e438f6e1be1bca6",
+        "bytes": 1126413,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-02/back.avif",
+        "sha256": "b45e85651b84b25654f19495facc9ce06bf7f0c403e5f0ee21393893f912f087",
+        "bytes": 38191,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-03",
+    "title": "Токийский гуль. Книга 3",
+    "isbn": "9785389156241",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-03/front.avif",
+        "sha256": "32c81693e6127a84fb95e01340cbc49181a623c4fbd5b1d5e12086276f660049",
+        "bytes": 136722,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-03/spine.png",
+        "sha256": "ef70624fe644d9f6da43f211c418fab577e62d9b71029933fc69fb260247f27c",
+        "bytes": 1187166,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-03/back.avif",
+        "sha256": "23bf8871a9aaff619f6d123ea5bacc79137226bd4eee9648fdc11f0f38c5a324",
+        "bytes": 61513,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-04",
+    "title": "Токийский гуль. Книга 4",
+    "isbn": "9785389160835",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-04/front.avif",
+        "sha256": "182d2ee59ecd5f4936b059bb20e88e3890ae233a96f08fa0f57373e695e103f7",
+        "bytes": 160657,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-04/spine.png",
+        "sha256": "8a9c5ad243fd052fec20d6d4f7cd18aaa0441ed5887bb349b5ed2eac72dbf89c",
+        "bytes": 1218198,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-04/back.avif",
+        "sha256": "91ba1cec6eb041b93e2017bf4ce2102e56c2b6999832a49edd55d4d1c4f7dc35",
+        "bytes": 83381,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-05",
+    "title": "Токийский гуль. Книга 5",
+    "isbn": "9785389162105",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-05/front.avif",
+        "sha256": "57b6bfe7a91438642ae866b3a546b85561257243b41a810dda5a0898a85ae11e",
+        "bytes": 121879,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-05/spine.png",
+        "sha256": "31e640ae78f3be253334406121ba3678d849da0845a7c28b92118f8967ae3103",
+        "bytes": 1180079,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-05/back.avif",
+        "sha256": "40c79545d36b472dbd2e8b6eaeed69ed45a22fb56b4e8bd65c23c975b05ffba2",
+        "bytes": 84305,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-06",
+    "title": "Токийский гуль. Книга 6",
+    "isbn": "9785389166189",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-06/front.avif",
+        "sha256": "20423819120fc6ed905dc47a3b82f723bdf494931bdbb59c49808236a60b6f20",
+        "bytes": 177741,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-06/spine.png",
+        "sha256": "fbecd3140ddc5f1a450f9fb3188d6b8e255e876af9a86888adb1f79e17bf52da",
+        "bytes": 1147332,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-06/back.avif",
+        "sha256": "0dd3554954cc8e3e2e0c05b00a8d834bb495854baf765ec96e40a27e09ac1527",
+        "bytes": 108372,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-07",
+    "title": "Токийский гуль. Книга 7",
+    "isbn": "9785389168862",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-07/front.avif",
+        "sha256": "9e229bc7b2e6faa9f1b174e93f69360ed6afdc6ac413e47b836ae3ee68acf67b",
+        "bytes": 132931,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-07/spine.png",
+        "sha256": "a5c9da66c2f3b273929ea6b646dfc378c61235b145b25acb329ff029aa805d31",
+        "bytes": 961270,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-07/back.avif",
+        "sha256": "d930804d9b1c9ff9a02887b4da67d39ca5f695561c32d3fe83ebd8f4949acf1d",
+        "bytes": 86068,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-re-01",
+    "title": "Токийский гуль: re. Книга 1",
+    "isbn": "9785389179721",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-01/front.avif",
+        "sha256": "c03e34e891dc3c5cf0ae24e483311235325f63b186342c676c7c42b1283abc29",
+        "bytes": 122696,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-01/spine.png",
+        "sha256": "06983f936f8d1497869da98363d7562730eed5d98fc4c8c532a34c3f08f0c54c",
+        "bytes": 291336,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-01/back.avif",
+        "sha256": "5548d043052df480d87e4dd18f85fe5d603676c8532a0cae35c41c7e8b31181b",
+        "bytes": 65112,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-re-02",
+    "title": "Токийский гуль: re. Книга 2",
+    "isbn": "9785389179769",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-02/front.avif",
+        "sha256": "bac083d1c950501f3aaa096a81124e21f736863e2ce5a60ef822d133afe176c1",
+        "bytes": 151034,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-02/spine.png",
+        "sha256": "90df746cab7275a64876d20dbc8027906055c2c6c5658a614def3e91fb08bd66",
+        "bytes": 287383,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-02/back.avif",
+        "sha256": "5ba2f0268fe696b5c8238b5a43ae8bb5e204edfd776c18b6819fc469e15db52f",
+        "bytes": 68233,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-re-03",
+    "title": "Токийский гуль: re. Книга 3",
+    "isbn": "9785389179776",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-03/front.avif",
+        "sha256": "287e72d12ebbe017ca0ddecc0057a1df0433f5745f50698cd34646eb8ff13eab",
+        "bytes": 130804,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-03/spine.png",
+        "sha256": "2183f9dfb55964f06f5e16a0a284850515fe8dd66c259eb951f4b6f2e3ee4f45",
+        "bytes": 255616,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-03/back.avif",
+        "sha256": "8f3ac17e38337932cad91175c7637c5b08d3a47e417cdcd2955d6693aee350a0",
+        "bytes": 48480,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-re-04",
+    "title": "Токийский гуль: re. Книга 4",
+    "isbn": "9785389179790",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-04/front.avif",
+        "sha256": "dc81b81c41a9f35840713adf68203bda3065b9f4c26d6ecd62cc7cae10fae022",
+        "bytes": 175992,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-04/spine.png",
+        "sha256": "11231a963f18a96e04aa77061b7960e9f59873d55ba5ff3308965f1d1938a06d",
+        "bytes": 278377,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-04/back.avif",
+        "sha256": "e80b4893dbec817d5d97cea41c53f2821f2c8c64080f1ce4af837cf9e7bd4ded",
+        "bytes": 144776,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-re-05",
+    "title": "Токийский гуль: re. Книга 5",
+    "isbn": "9785389179806",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-05/front.avif",
+        "sha256": "ac8639926922dd6a1ff5ec8608bb7683715212065c711ff670e11049dd63f60e",
+        "bytes": 251964,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-05/spine.png",
+        "sha256": "404c064bec6bbfcefd35896d917fdb6b213e61614fea65d9f77281784d8e043e",
+        "bytes": 279571,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-05/back.png",
+        "sha256": "59488eb111d9beb8b484f686c7db4f0c3e58ce230eb93f62a098a650e0d8307f",
+        "bytes": 2824894,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-re-06",
+    "title": "Токийский гуль: re. Книга 6",
+    "isbn": "9785389196711",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-06/front.avif",
+        "sha256": "fb8431802b64a03066ab3d4e5ae6ae9b40ce3d2a64f9b9f7afe8a26fe5ab81b6",
+        "bytes": 151381,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-06/spine.png",
+        "sha256": "44ad21e03410c947cec3ffda11f17dce3e59777ce6acc0ad3cd5519eec8d0135",
+        "bytes": 275676,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-06/back.webp",
+        "sha256": "e4ba39fae7680c64468c9c3ab06ef1667dbc80491494e6ce9d6918ed68d28655",
+        "bytes": 1666960,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-re-07",
+    "title": "Токийский гуль: re. Книга 7",
+    "isbn": "9785389200883",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-07/front.avif",
+        "sha256": "9f02ec70a0115f2028c89a873c0f60ef399cdf455fbb1d85cf4e8fe426a33e04",
+        "bytes": 151576,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-07/spine.png",
+        "sha256": "e763f875e8dc00d586b04d8ab7eedead231c71408af920e813979cf9bb018e50",
+        "bytes": 291328,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-07/back.webp",
+        "sha256": "3c2316d1cf38da9c59a3241c9db00c266a95bc5c4847472b93bfedf63de552e4",
+        "bytes": 1795944,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "tokyo-ghoul-re-08",
+    "title": "Токийский гуль: re. Книга 8",
+    "isbn": "9785389207400",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-08/front.avif",
+        "sha256": "8aa87b5bf26092b600b600f63d85c48c32284f186e6c234730eba6bbcad7fd75",
+        "bytes": 138863,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-08/spine.png",
+        "sha256": "087a686f3ee36c0a811e9d06a11713ab2dbceb599e9af0e91b9fe7a18e2e18d0",
+        "bytes": 287422,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "copied",
+        "path": "images/tokyo-ghoul-re-08/back.avif",
+        "sha256": "fc9912901a20d73cf47bbe3ed032874875d76a4cd4c9e16cb4be56fdf12f7d38",
+        "bytes": 31131,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      }
+    }
+  },
+  {
+    "id": "novel-days",
+    "title": "Токийский гуль. Дни",
+    "isbn": "9785389170988",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/novel-days/front.avif",
+        "sha256": "573f66d1e574a97728fcba81a896e1d36331816f8814f30cdd594a7d9175df24",
+        "bytes": 115282,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/novel-days/spine.png",
+        "sha256": "32c7a4e5fd36c33260822820480503a3497fccc0c6572e1e27f7c61223686628",
+        "bytes": 534507,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "missing"
+      }
+    }
+  },
+  {
+    "id": "novel-void",
+    "title": "Токийский гуль. Пустота",
+    "isbn": "9785389173194",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/novel-void/front.avif",
+        "sha256": "b4c68e99100628d36eb49674e63fedefb83c94b577a537851de78fadcddb1b39",
+        "bytes": 123036,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/novel-void/spine.png",
+        "sha256": "260b8e8a6fbbc0db6058c9bb4d303b04fe49270fec777f7fbdc02131c6eae216",
+        "bytes": 538062,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "missing"
+      }
+    }
+  },
+  {
+    "id": "novel-past",
+    "title": "Токийский гуль. Прошлое",
+    "isbn": "9785389173187",
+    "images": {
+      "front": {
+        "status": "copied",
+        "path": "images/novel-past/front.avif",
+        "sha256": "e140514c3225a701fb546a5a7307a7f19d4a931aa296d1475184193326bcc8e5",
+        "bytes": 100722,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "spine": {
+        "status": "copied",
+        "path": "images/novel-past/spine.png",
+        "sha256": "031f8fab6e49a2a55393ad64271498be16dc1d506b848a87ab73e55b0a8f3e00",
+        "bytes": 536223,
+        "provenance": "unverified",
+        "redistribution_permission": "unverified"
+      },
+      "back": {
+        "status": "missing"
+      }
+    }
+  },
+  {
+    "id": "artbook-zakki",
+    "title": "Токийский гуль: zakki",
+    "isbn": "9785389203860",
+    "images": {
+      "front": {
+        "status": "missing"
+      },
+      "spine": {
+        "status": "missing"
+      },
+      "back": {
+        "status": "missing"
+      }
+    }
+  },
+  {
+    "id": "artbook-zakki-re",
+    "title": "Токийский гуль: zakki: re",
+    "isbn": "9785389227194",
+    "images": {
+      "front": {
+        "status": "missing"
+      },
+      "spine": {
+        "status": "missing"
+      },
+      "back": {
+        "status": "missing"
+      }
+    }
+  }
+]
